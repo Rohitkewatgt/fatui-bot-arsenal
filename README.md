@@ -20,8 +20,8 @@ A Discord voice application featuring text-to-speech functionality and voice-cha
 
 Available documentation:
 
-- [Privacy Policy](marionette/privacy.html)
-- [Terms of Service](marionette/terms.html)
+- [Privacy Policy][(marionette/privacy.html)](https://rohitkewatgt.github.io/fatui-bot-arsenal/marionette/privacy.html)
+- [Terms of Service][(marionette/terms.html)](https://rohitkewatgt.github.io/fatui-bot-arsenal/marionette/terms.html)
 
 ## Features
 
